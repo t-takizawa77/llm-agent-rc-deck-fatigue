@@ -1,13 +1,20 @@
 {
-  "title": "Bridge LLM Demo",
+  "title": "llm-agent-rc-deck-fatigue",
   "upload_type": "software",
-  "description": "Demo code for the LLM tool-calling layer and the LoRA training script of the paper \"[PAPER TITLE]\". Real bridge data are not included.",
+  "description": "Demo code for an LLM-based agent for preprocessing fatigue analysis of reinforced-concrete bridge decks, including the tool-calling layer and LoRA training script. Real bridge data are not included.",
   "creators": [
-    {"name": "Takizawa, Tomoki", "affiliation": "The University of Tokyo, Japan"}
+    {
+      "name": "Takizawa, Tomoki",
+      "affiliation": "The University of Tokyo"
+    }
   ],
   "license": "MIT",
-  "keywords": ["large language model", "tool calling", "bridge deck", "fatigue analysis", "LoRA", "MLX"],
-  "related_identifiers": [
-    {"identifier": "[PAPER DOI]", "relation": "isSupplementTo", "scheme": "doi"}
+  "keywords": [
+    "large language model",
+    "tool calling",
+    "bridge deck",
+    "fatigue analysis",
+    "LoRA",
+    "MLX"
   ]
 }

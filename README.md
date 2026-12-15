@@ -1,6 +1,6 @@
 # LLM tool-calling demo and LoRA training script for bridge-deck fatigue analysis
 
-This repository accompanies the paper "[PAPER TITLE]".
+This repository accompanies the paper "Development of an LLM-based agent for semi-automated preprocessing of fatigue analysis of in-service reinforced-concrete bridge decks".
 It contains
 
 - `llm_demo.py` – the LLM tool-calling layer (agent loop) with **demo tools** that return fictitious sample values, and
@@ -12,7 +12,7 @@ It contains
 
 | Included | Not included (reason) |
 |---|---|
-| Agent loop with the two dialogue formats (prompt-based / harmony) | Real data of the bridge inventory database: bridge IDs, real bridge names, dimensions, inspection (damage) records, drawings, values obtained from the database (the database is a paid, licensed service) |
+| Agent loop with the two dialogue formats (prompt-based / harmony) | Real data of the bridge inventory database |
 | System prompt and introductory part of the user prompt (English translation) | Code that accesses the database, API endpoints, credentials |
 | Machine-readable schemas of the seven tools, with plain field names and with field names that include units | LoRA adapter weights (trained on drawings from the database) |
 | Seven demo tools with the same input/output format as in the study | Drawings used for training and evaluation |
@@ -111,20 +111,9 @@ mlx-vlm 0.3.3 needs three fixes to train Llama 3.2 Vision. `lora.py` applies the
 
 `data/example/` contains one dummy example with a synthetic drawing. The drawings used in the study are not included.
 
-## Correspondence with the paper
-
-| Paper | Repository |
-|---|---|
-| Table 2 (tools and their inputs/outputs) | `TOOLS`, demo tool functions in `llm_demo.py` |
-| Appendix D (field names with units) | `UNIT_FIELD_NAMES` in `llm_demo.py`, `--units` |
-| Section 4.5 (argument checks) | `check_arguments` in `llm_demo.py`, `--check` |
-| Table A2 (LoRA settings) | `TrainConfig` in `lora.py` |
-| [Section of the dialogue formats] | `--format`, `HarmonyChat` in `llm_demo.py` |
 
 ## License and citation
 
 This repository is licensed under the MIT License (see `LICENSE`).
 
 Parts of `lora.py` are adapted from [mlx-vlm](https://github.com/Blaizzy/mlx-vlm) v0.3.3, which is licensed under the MIT License (see `THIRD_PARTY_LICENSES.txt`).
-
-Please cite the paper (see `CITATION.cff`).
