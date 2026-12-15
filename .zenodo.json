@@ -1,0 +1,13 @@
+{
+  "title": "Bridge LLM Demo",
+  "upload_type": "software",
+  "description": "Demo code for the LLM tool-calling layer and the LoRA training script of the paper \"[PAPER TITLE]\". Real bridge data are not included.",
+  "creators": [
+    {"name": "Takizawa, Tomoki", "affiliation": "The University of Tokyo, Japan"}
+  ],
+  "license": "MIT",
+  "keywords": ["large language model", "tool calling", "bridge deck", "fatigue analysis", "LoRA", "MLX"],
+  "related_identifiers": [
+    {"identifier": "[PAPER DOI]", "relation": "isSupplementTo", "scheme": "doi"}
+  ]
+}

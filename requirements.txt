@@ -1,0 +1,8 @@
+# Apple silicon (macOS), Python 3.11
+mlx==0.30.0
+mlx-lm==0.29.1
+mlx-vlm==0.3.3
+transformers==4.55.4
+openai-harmony==0.0.8
+datasets==4.0.0
+numpy
